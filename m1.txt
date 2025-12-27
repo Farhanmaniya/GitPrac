@@ -1,2 +1,5 @@
 It is file m1.txt.
 In this file only for commiting on first branch(main).
+
+it is file m2.txt.
+it is commit of second branch(Farhan).
